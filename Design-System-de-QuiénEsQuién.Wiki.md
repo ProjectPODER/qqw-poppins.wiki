@@ -6,7 +6,7 @@ La captura del estado -mediante la cual intereses económicos privados interfier
 
 QuiénEsQuién.Wiki está promovido por [PODER](http://projectpoder.org/es/), construido enteramente usando software libre y siempre bajo premisas de datos abiertos. La información está abierta a organizaciones de la sociedad civil, medios de comunicación, académicos, investigadores y otros actores que busquen evidenciar la captura del estado y otros fenómenos asociados.
 
-Somos más efectivos si trabajamos de forma colaborativa compartiendo datos e información del estado en la región, por esto formamos parte de [Interconexión.lat](http://www.interconexion.lat/). Si estás interesado en hacer un proyecto conjunto, quieres añadir una nueva fuente de información o tienes dudas sobre los datos o cómo cruzarlos, escríbenos a [info@quienequien.wiki](mailto:info@quienequien.wiki).
+Somos más efectivos si trabajamos de forma colaborativa compartiendo datos e información del estado en la región, por esto formamos parte de [Interconexión.lat](http://www.interconexion.lat/). Si estás interesado en hacer un proyecto conjunto, quieres añadir una nueva fuente de información o tienes dudas sobre los datos o cómo cruzarlos, escríbenos a [info@quienesquien.wiki](mailto:info@quienesquien.wiki).
 
 ## Actualizaciones
 
@@ -36,4 +36,6 @@ Somos más efectivos si trabajamos de forma colaborativa compartiendo datos e in
 
 **Mayo 2014** - Se lanza la primera versión de QuiénEsQuién.Wiki bajo la dirección rindecuentas.org ya que en aquel momento compartían espacio datos y periodismo. La plataforma estaba construida en base a Semantic Media Wiki y contenía datos del mercado de valores de la Bolsa de Valores de México. https://web.archive.org/web/20140516062253/http://rindecuentas.org/wiki/Monitor_Empresarial
 
-> “_No se trata de construir un sistema sino un instrumento, una lógica propia a las relaciones de poder y a las luchas que se comprometen alrededor de ellas_”, decía Michel Foucault en su libro Un diálogo sobre el poder y otras conversaciones. Siguiendo la lógica del filósofo francés, alrededor de la base de datos de QuiénEsQuién.wiki construimos herramientas e instrumentos que permitan explicar mejor las relaciones de poder y cómo luchar contra ellas.
+> “_No se trata de construir un sistema sino un instrumento, una lógica propia a las relaciones de poder y a las luchas que se comprometen alrededor de ellas_”, decía Michel Foucault en su libro Un diálogo sobre el poder y otras conversaciones. 
+
+Siguiendo la lógica del filósofo francés, alrededor de la base de datos de QuiénEsQuién.wiki construimos herramientas e instrumentos que permitan explicar mejor las relaciones de poder y cómo luchar contra ellas.
