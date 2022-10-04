@@ -39,3 +39,17 @@ Somos más efectivos si trabajamos de forma colaborativa compartiendo datos e in
 > “_No se trata de construir un sistema sino un instrumento, una lógica propia a las relaciones de poder y a las luchas que se comprometen alrededor de ellas_”, decía Michel Foucault en su libro Un diálogo sobre el poder y otras conversaciones. 
 
 Siguiendo la lógica del filósofo francés, alrededor de la base de datos de QuiénEsQuién.wiki construimos herramientas e instrumentos que permitan explicar mejor las relaciones de poder y cómo luchar contra ellas.
+
+
+
+
+# Guía de estilos
+
+## Imagotipo
+
+![Imagotipo de QQW](https://github.com/ProjectPODER/qqw-poppins/blob/main/public/images/single.png)
+
+![Imagotipo en blanco para fondos oscuros](https://github.com/ProjectPODER/qqw-poppins/blob/main/public/images/logoqqw-blanco.png)
+
+![Ícono](https://github.com/ProjectPODER/qqw-poppins/blob/main/public/images/imalogo.png)
+
