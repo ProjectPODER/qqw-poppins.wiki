@@ -65,7 +65,7 @@ Montserrat, Sans Serif.
 
 Font Awsome y custome icons.
 
-| Primera columna | Segunda columna |
+| Concepto | ícono |
 | -- | -- | 
 | Dependencia | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/landmark.svg) | 
 | Proveedor | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/dolly.svg) |  
