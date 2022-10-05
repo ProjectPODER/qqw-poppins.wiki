@@ -42,14 +42,46 @@ Siguiendo la lógica del filósofo francés, alrededor de la base de datos de Qu
 
 
 
-
 # Guía de estilos
 
 ## Imagotipo
 
 ![Imagotipo de QQW](https://github.com/ProjectPODER/qqw-poppins/blob/main/public/images/single.png)
 
+**Imagotipo en fondos oscuros**
+
 ![Imagotipo en blanco para fondos oscuros](https://github.com/ProjectPODER/qqw-poppins/blob/main/public/images/logoqqw-blanco.png)
 
-![Ícono](https://github.com/ProjectPODER/qqw-poppins/blob/main/public/images/imalogo.png)
+**Favicon**
 
+![Favicon](https://github.com/ProjectPODER/qqw-poppins/blob/main/public/images/favicon-96x96.png)
+
+
+## Tipografías
+
+Montserrat, Sans Serif.
+
+## Iconografía
+
+Font Awsome y custome icons.
+
+| Primera columna | Segunda columna |
+| -- | -- | 
+| Dependencia | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/landmark.svg) | 
+| Proveedor | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/dolly.svg) |  
+| Monto | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/dollar-sign.svg) |  
+| Calendario | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/calendar-days.svg) |
+| Adjudicación | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/clipboard-list.svg) |
+| Persona | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/user.svg) |
+| Hombre | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/mars.svg) |
+| Mujer | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/venus.svg) |
+| Bolsa de valores | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/chart-line.svg) |
+| Empresa | ![](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/building.svg) |
+| Institución | ![](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/.svg) |
+| Comprador | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/chart-line.svg) | 
+| Unidad Compradora | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/cart-shopping.svg) |
+| Estado | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/map-location.svg) |
+| Ciudad | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/city.svg) |
+| País | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/flag.svg) |
+| Contratos | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/file.svg) |
+| Medicinas y vacunas | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/prescription-bottle-medical.svg) |
