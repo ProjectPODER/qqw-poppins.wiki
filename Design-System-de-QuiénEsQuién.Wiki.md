@@ -85,3 +85,24 @@ Font Awsome y custome icons.
 | País | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/flag.svg) |
 | Contratos | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/file.svg) |
 | Medicinas y vacunas | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/prescription-bottle-medical.svg) |
+
+## Colores
+
+### Primarios
+
+`#DB2828`
+$blue =        `#2b00f7`
+$darkblue =    `#2d1c9d`
+$verydarkblue= `#110046`
+
+Secundarios
+$lightgray =   `#f7f7f7`
+$gray =        `#9B9B9B`
+$darkgray =    `#5c5c5c`
+$red =         `#db2828`
+$green =       `#278529`
+$gold =        `#b6893e`
+
+
+
+
