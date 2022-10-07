@@ -77,7 +77,7 @@ Font Awsome y custome icons.
 | Mujer | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/venus.svg) |
 | Bolsa de valores | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/chart-line.svg) |
 | Empresa | ![](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/building.svg) |
-| Institución | ![](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/.svg) |
+| Institución | ![](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/landmark.svg) |
 | Comprador | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/chart-line.svg) | 
 | Unidad Compradora | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/cart-shopping.svg) |
 | Estado | ![Ícono](https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/map-location.svg) |
