@@ -90,17 +90,24 @@ Font Awsome y custome icons.
 
 ### Primarios
 
-`#DB2828`
 $blue =        `#2b00f7`
+
 $darkblue =    `#2d1c9d`
+
 $verydarkblue= `#110046`
 
-Secundarios
+### Secundarios
+
 $lightgray =   `#f7f7f7`
+
 $gray =        `#9B9B9B`
+
 $darkgray =    `#5c5c5c`
+
 $red =         `#db2828`
+
 $green =       `#278529`
+
 $gold =        `#b6893e`
 
 
